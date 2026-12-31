@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Rafta: Grocery Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="support.html">Support</a>
+    <a href="tr/privacy.html">Türkçe</a>
+  </nav>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      Effective date: January 1, 2027<br>
+      Publisher: Emre Ölmez<br>
+      Contact: <a href="mailto:emreolmez.apps@icloud.com?subject=Rafta">emreolmez.apps@icloud.com</a>
+    </p>
+
+    <h2>Summary</h2>
+    <p>Rafta: Grocery Calculator has no user accounts, no ads, no cross-app tracking, and no server of ours. Your cart data stays on your device. We use TelemetryDeck for limited usage analytics and RevenueCat with Apple for in-app purchases.</p>
+
+    <h2>Data stored on your device</h2>
+    <p>The app stores your shopping data locally using SwiftData (with no iCloud sync):</p>
+    <ul>
+      <li>Product names, prices, package sizes, quantities, protein values you enter, the food or egg size you choose, and promotions</li>
+      <li>Your cart tax rate and budget</li>
+    </ul>
+    <p>It also stores app preferences, onboarding state, and your daily free scan count locally using UserDefaults.</p>
+    <p>Deleting the app removes this data from your device. If you make a device backup through Apple, that backup may include app data.</p>
+
+    <h2>Camera and text recognition</h2>
+    <p>The camera is used only to read shelf price tags. Text recognition runs on your device. The app does not save or upload photos. You can turn camera access off at any time in iOS Settings, and manual entry still works without it.</p>
+
+    <h2>Analytics (TelemetryDeck)</h2>
+    <p>To understand basic app usage, the app sends five events to TelemetryDeck:</p>
+    <ul>
+      <li><code>scan</code>: market and whether the scan was for the first or second item</li>
+      <li><code>add</code>: source (scan, manual, or compare), market, and whether the item was edited before adding</li>
+      <li><code>compare</code>: source (scan or manual), market, and outcome (winner, equal, or not comparable)</li>
+      <li><code>paywall_view</code>: where the paywall was shown from</li>
+      <li><code>purchase</code>: where the paywall was shown from and the offer ID</li>
+    </ul>
+    <p>These events never include product names, prices, totals, budgets, photos, or shelf-tag text.</p>
+    <p>The TelemetryDeck SDK also attaches technical metadata to each event: a one-way hash of Apple's identifier for vendor, a random session ID, event time and calendar fields, app version, device model, OS version, screen size and orientation, language, region, time zone, appearance and accessibility display settings (such as text size, bold text, and reduce motion), app build and distribution type (such as App Store or TestFlight), processor architecture, layout direction, SDK version, and basic usage statistics (a first-use date field, number of days used, session count, and session length). This data is not linked to your name or an account. The app does not include an in-app switch to disable analytics.</p>
+    <p>TelemetryDeck receives your IP address when the app connects to it. Read <a href="https://telemetrydeck.com/privacy/">TelemetryDeck's privacy policy</a> for more information.</p>
+
+    <h2>Purchases (Apple and RevenueCat)</h2>
+    <p>Rafta Pro is a one-time purchase processed by Apple through the App Store. We never see your payment card details.</p>
+    <p>We use RevenueCat to check whether Pro is unlocked and to restore purchases. RevenueCat is contacted at app launch even if you do not buy Pro. It receives a random app user ID, Apple's identifier for vendor, transaction and receipt data, app and OS version, device model, preferred languages, App Store country, and your IP address when contacted. We do not send RevenueCat your name, email address, cart data, or advertising identifier.</p>
+    <p>Read <a href="https://www.revenuecat.com/privacy/">RevenueCat's privacy policy</a> for more information.</p>
+
+    <h2>Data sharing</h2>
+    <p>Data is shared only with Apple, TelemetryDeck, and RevenueCat as described above. We do not sell data or share it with advertisers.</p>
+
+    <h2>Retention and deletion requests</h2>
+    <p>Deleting a cart item also deletes its product name, package size, protein values, and the food or egg size you choose from the app, and leaving the budget blank removes the budget. If you have questions about data processed by TelemetryDeck or RevenueCat, or want to request deletion, reach out using the contact information below.</p>
+
+    <h2>Children</h2>
+    <p>Rafta is a general-purpose shopping tool and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy when the app or its providers change. When we do, we will update the effective date at the top of this page.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, contact us at: <a href="mailto:emreolmez.apps@icloud.com?subject=Rafta">emreolmez.apps@icloud.com</a></p>
+  </main>
+</body>
+</html>

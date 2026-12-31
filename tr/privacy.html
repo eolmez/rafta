@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gizlilik Politikası — Rafta: Birim Fiyat Hesaplama</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav>
+    <a href="../index.html">Ana sayfa</a>
+    <a href="support.html">Destek</a>
+    <a href="../privacy.html">English</a>
+  </nav>
+
+  <main>
+    <h1>Gizlilik Politikası</h1>
+    <p class="meta">
+      Yürürlük tarihi: 1 Ocak 2027<br>
+      Yayıncı: Emre Ölmez<br>
+      İletişim: <a href="mailto:emreolmez.apps@icloud.com?subject=Rafta">emreolmez.apps@icloud.com</a>
+    </p>
+    <p>Bu politika, App Store'da <strong>Rafta: Birim Fiyat Hesaplama</strong> adıyla listelenen ve ana ekranınızda <strong>Rafta</strong> olarak görünen uygulama için geçerlidir.</p>
+
+    <h2>Özet</h2>
+    <p>Rafta'da kullanıcı hesabı, reklam, uygulamalar arası takip ve bize ait bir sunucu yoktur. Sepet verileriniz cihazınızda kalır. Sınırlı kullanım analizleri için TelemetryDeck, uygulama içi satın alımlar için ise Apple ile birlikte RevenueCat kullanılır.</p>
+
+    <h2>Cihazınızda saklanan veriler</h2>
+    <p>Uygulama, alışveriş verilerinizi SwiftData kullanarak yalnızca cihazınızda saklar (iCloud eşitlemesi yoktur):</p>
+    <ul>
+      <li>Ürün adları, fiyatlar, paket miktarları, adetler, girdiğiniz protein değerleri, seçtiğiniz besin veya yumurta boyu ve kampanyalar</li>
+      <li>Sepetinizdeki vergi oranı ve bütçe</li>
+    </ul>
+    <p>Uygulama tercihleri, başlangıç ekranı durumu ve günlük ücretsiz tarama sayınız ise UserDefaults kullanılarak cihazınızda tutulur.</p>
+    <p>Uygulamayı sildiğinizde bu veriler cihazınızdan kaldırılır. Apple üzerinden bir cihaz yedeği oluşturuyorsanız bu yedek uygulama verilerini içerebilir.</p>
+
+    <h2>Kamera ve metin tanıma</h2>
+    <p>Kamera yalnızca raf fiyat etiketlerini okumak için kullanılır. Metin tanıma cihazınızda çalışır. Uygulama fotoğraf kaydetmez ve hiçbir yere yüklemez. Kamera erişimini istediğiniz zaman iOS Ayarlar bölümünden kapatabilirsiniz; elle giriş özelliği kamera olmadan da çalışır.</p>
+
+    <h2>Analiz (TelemetryDeck)</h2>
+    <p>Temel uygulama kullanımını anlamak için TelemetryDeck'e beş olay gönderilir:</p>
+    <ul>
+      <li><code>scan</code>: pazar ve taramanın ilk mi ikinci mi ürün için yapıldığı</li>
+      <li><code>add</code>: ekleme kaynağı (tarama, elle giriş veya karşılaştırma), pazar ve ürünün eklenmeden önce düzenlenip düzenlenmediği</li>
+      <li><code>compare</code>: karşılaştırma kaynağı (tarama veya elle giriş), pazar ve sonuç türü (kazanan, eşit veya karşılaştırılamaz)</li>
+      <li><code>paywall_view</code>: satın alma ekranının nereden açıldığı</li>
+      <li><code>purchase</code>: satın alma ekranının nereden açıldığı ve teklif kimliği</li>
+    </ul>
+    <p>Bu olaylar ürün adlarını, fiyatları, toplamları, bütçeleri, fotoğrafları veya etiket metinlerini asla içermez.</p>
+    <p>TelemetryDeck SDK'sı ayrıca her olaya teknik bilgiler ekler: Apple'ın satıcı kimliğinin (identifier for vendor) tek yönlü özeti (hash), rastgele bir oturum kimliği, olay zamanı ve takvim alanları, uygulama sürümü, cihaz modeli, işletim sistemi sürümü, ekran boyutu ve yönü, dil, bölge, saat dilimi, görünüm ve erişilebilirlik ekran ayarları (metin boyutu, kalın metin, hareketi azaltma gibi), uygulamanın derleme ve dağıtım türü (App Store veya TestFlight gibi), işlemci mimarisi, yerleşim yönü, SDK sürümü ve temel kullanım istatistikleri (ilk kullanım tarihi alanı, kullanılan gün sayısı, oturum sayısı ve oturum süresi). Bu bilgiler adınızla veya bir hesapla ilişkilendirilmez. Uygulama içinde analizleri kapatmaya yönelik bir anahtar bulunmamaktadır.</p>
+    <p>Uygulama TelemetryDeck'e bağlandığında IP adresiniz TelemetryDeck'e ulaşır. Ayrıntılar için <a href="https://telemetrydeck.com/privacy/">TelemetryDeck gizlilik politikasını</a> inceleyebilirsiniz.</p>
+
+    <h2>Satın alımlar (Apple ve RevenueCat)</h2>
+    <p>Rafta Pro, Apple tarafından App Store üzerinden işlenen tek seferlik bir satın alımdır. Kart bilgilerinizi asla görmeyiz.</p>
+    <p>Pro'nun açık olup olmadığını kontrol etmek ve satın alımları geri yüklemek için RevenueCat kullanılır. Pro satın almasanız bile uygulama açılışında RevenueCat ile bağlantı kurulur. RevenueCat'e rastgele bir uygulama kullanıcı kimliği, Apple'ın satıcı kimliği, işlem/fiş verileri, uygulama ve işletim sistemi sürümü, cihaz modeli, tercih edilen diller, App Store ülkesi ve bağlantı sırasında IP adresiniz iletilir. RevenueCat'e adınız, e-posta adresiniz, sepet verileriniz veya reklam kimliğiniz gönderilmez.</p>
+    <p>Ayrıntılar için <a href="https://www.revenuecat.com/privacy/">RevenueCat gizlilik politikasını</a> inceleyebilirsiniz.</p>
+
+    <h2>Veri paylaşımı</h2>
+    <p>Veriler yalnızca yukarıda belirtilen amaçlarla Apple, TelemetryDeck ve RevenueCat ile paylaşılır. Veriler satılmaz ve reklam verenlerle paylaşılmaz.</p>
+
+    <h2>Saklama ve silme talepleri</h2>
+    <p>Bir ürünü sildiğinizde ürünün adı, paket miktarı, protein değerleri ve seçtiğiniz besin veya yumurta boyu da uygulamadan silinir; bütçe alanını boş bıraktığınızda bütçe silinir. TelemetryDeck veya RevenueCat tarafından işlenen veriler hakkında sorunuz varsa ya da silme talebinde bulunmak istiyorsanız aşağıdaki iletişim bilgisinden bize ulaşabilirsiniz.</p>
+
+    <h2>Çocuklar</h2>
+    <p>Uygulama genel kullanıma yönelik bir alışveriş aracıdır ve 13 yaş altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamayız.</p>
+
+    <h2>Politika değişiklikleri</h2>
+    <p>Uygulama veya hizmet sağlayıcılar değiştiğinde bu politika güncellenebilir. Güncelleme yapıldığında sayfanın üstündeki yürürlük tarihi yenilenir.</p>
+
+    <h2>İletişim</h2>
+    <p>Bu gizlilik politikasıyla ilgili sorularınız için bizimle şu adresten iletişime geçebilirsiniz: <a href="mailto:emreolmez.apps@icloud.com?subject=Rafta">emreolmez.apps@icloud.com</a></p>
+  </main>
+</body>
+</html>
